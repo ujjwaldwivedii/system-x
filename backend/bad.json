@@ -1,0 +1,1 @@
+{"batchId":"demo-batch-002","updates":[{"branch":"NRT-01","sku":"SKU-1001","delta":5,"reason":"delivery"},{"branch":"NRT-01","sku":"SKU-1002","delta":-9999,"reason":"sale"}]}
